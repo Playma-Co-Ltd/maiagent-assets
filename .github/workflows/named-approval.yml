@@ -1,0 +1,34 @@
+name: Named Approval
+
+# 具名核可檢查：小麥改到對外承諾的受管路徑要一位有寫入權限的同事 approve；人改到只留提醒、不擋。
+# 判定在 Playma-Co-Ltd/maiagent-ci-gates 的 named-approval（main），受管清單在預設分支的 .github/named-approval.toml。
+#
+# 為什麼是 pull_request_target：這個事件的 workflow 定義一律取自預設分支，PR 改這個檔或設定檔都影響不了自己的判定；
+# PR 的內容只抓成資料讀，不 checkout、不執行。check 名稱是 job 名稱 `named-approval`，設成必要檢查時 ruleset 認的是它。
+# 刻意不加 paths 過濾與 job 層級 `if:`：必要檢查缺席或被跳過都會讓 PR 卡住或被當成通過。
+
+on:
+  pull_request_target:
+    # edited：base 改指另一條分支要依新 base 重算。
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+
+permissions: {}
+
+# 依 PR 與 head 分組：同一個 head 再觸發時取消舊的判定；不同 head 互不取消。
+concurrency:
+  group: named-approval-${{ github.event.pull_request.number }}-${{ github.event.pull_request.head.sha }}
+  cancel-in-progress: true
+
+jobs:
+  named-approval:
+    name: named-approval
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: Playma-Co-Ltd/maiagent-ci-gates/named-approval@main
+        with:
+          # 觀察期：還沒有分支規則要求這個檢查時，以設定裡的候選分支當受信任分支。設成必要檢查後刪掉這行。
+          observation: 'true'

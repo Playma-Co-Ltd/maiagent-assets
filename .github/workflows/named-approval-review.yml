@@ -1,0 +1,22 @@
+name: Named Approval Review
+
+# 審查送出或撤回的訊號：named-approval-rerun.yml 在這個 workflow 跑完後重跑 named-approval。
+# 這個事件跑的是 PR 自己的 workflow 定義，所以這裡不拿任何權限、不做任何事；PR 改掉它最多讓自己等不到重跑。
+
+on:
+  pull_request_review:
+    types: [submitted, dismissed]
+
+permissions: {}
+
+jobs:
+  signal:
+    name: named-approval-review
+    # 純留言不改變核可狀態，不必重跑（job 被跳過時 named-approval-rerun.yml 也跳過）。這個 job 不是必要檢查。
+    if: github.event.review.state != 'commented'
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    steps:
+      - env:
+          REVIEW_STATE: ${{ github.event.review.state }}
+        run: echo "review $REVIEW_STATE; named-approval-rerun.yml re-runs named-approval"

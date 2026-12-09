@@ -1,0 +1,29 @@
+name: Named Approval Rerun
+
+# 審查送出或撤回後（named-approval-review.yml 跑完），重跑那支 PR 目前 head 的 named-approval。
+# workflow_run 的定義一律取自預設分支，重跑的權限只留在這裡。
+
+on:
+  workflow_run:
+    workflows: ["Named Approval Review"]
+    types: [completed]
+
+permissions: {}
+
+concurrency:
+  group: named-approval-rerun-${{ github.event.workflow_run.head_sha }}
+  cancel-in-progress: false
+
+jobs:
+  rerun:
+    name: named-approval-rerun
+    if: github.event.workflow_run.event == 'pull_request_review' && github.event.workflow_run.conclusion != 'skipped'
+    runs-on: ubuntu-24.04
+    # 等的是 named-approval 判定結束（最多 15 分鐘，加上排隊）；逾時就要人手動重跑。
+    timeout-minutes: 60
+    permissions:
+      actions: write
+      contents: read
+      pull-requests: read
+    steps:
+      - uses: Playma-Co-Ltd/maiagent-ci-gates/named-approval/rerun@main
