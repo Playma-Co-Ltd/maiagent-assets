@@ -1,6 +1,8 @@
 # 具名核可檢查（named-approval）的受管路徑：對外承諾的內容。小麥改到要一位有寫入權限的同事 approve，人改到只留提醒。
-# 判定在 Playma-Co-Ltd/maiagent-ci-gates；檢查一律讀預設分支上的這個檔。這個檔與 named-approval*.yml 一律受管，不必列。
-# 清單由 .github/CODEOWNERS 忠實轉來（2026-12-09），範圍不增不減；寫法：`*` 不跨 `/`，`**` 跨目錄，結尾 `/` 指整個目錄，`!` 開頭是例外。
+# 判定在 Playma-Co-Ltd/maiagent-ci-gates；檢查一律讀預設分支上的這個檔。
+# 清單由 .github/CODEOWNERS 忠實轉來（2026-12-09），範圍不增不減，順序照原檔（最後一條符合的算數）。
+# 寫法：一律 / 開頭、從 repo 根目錄起算；整個目錄寫成結尾 /；`*` 不跨 /；`!` 開頭是例外；最後一條符合的算數。
+# 這個檔、.github/workflows/ 與 .github/actions/ 一律受管（小麥改要核可、人改不提醒），不必列。
 managed = [
   "/terms-of-service.html",
   "/privacy-policy.html",
