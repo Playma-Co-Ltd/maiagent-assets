@@ -1,18 +1,18 @@
 {
   "Doc PDF/en/API docs.pdf": {
-    "blob": "53b3424fa410bd85aa914178840c778f234b5a7c",
-    "source_sha": "f5cc60ba19a30c821fb28a4435584db5b55853ea"
+    "blob": "2d2a0d7b9728e12895e5ab8a3f058faec55af795",
+    "source_sha": "417ec69cb375a7b3241435eec2a08b3d669e5890"
   },
   "Doc PDF/en/API preparation.pdf": {
-    "blob": "9b26589830192670a27f849a1b53d073ddf21027",
-    "source_sha": "f5cc60ba19a30c821fb28a4435584db5b55853ea"
+    "blob": "3f4ff2b3051028afd311c7e116f9af8e43c17af0",
+    "source_sha": "417ec69cb375a7b3241435eec2a08b3d669e5890"
   },
   "Doc PDF/zh-tw/API \u6587\u4ef6.pdf": {
-    "blob": "54e43c4db77e7c095095c50a5bcbb31ea1fac54e",
-    "source_sha": "453cb28f81f82518b3ce1110d29595da4fd3ba57"
+    "blob": "db58478479922449e2df1e0f7766ac44bd5e2529",
+    "source_sha": "417ec69cb375a7b3241435eec2a08b3d669e5890"
   },
   "Doc PDF/zh-tw/API \u6587\u4ef6\u524d\u7f6e\u4f5c\u696d.pdf": {
-    "blob": "ef5a191a394095d45275d93c94fa1f67e72ddf64",
-    "source_sha": "453cb28f81f82518b3ce1110d29595da4fd3ba57"
+    "blob": "b8f6826f67db3599f12714df867f72a4f60e39f5",
+    "source_sha": "417ec69cb375a7b3241435eec2a08b3d669e5890"
   }
 }
