@@ -1,14 +1,14 @@
 {
   "Doc PDF/en/maiagent-tech-gitbook_en.pdf": {
-    "blob": "9a00a652735b42d0e98b273ea0ef4fce568e160b",
-    "source_sha": "63e7c1a39f168a804442a1dd5b8b86836bcf429a"
+    "blob": "bce0cd0b23b0d64c3e70ecad0fd4fa8c55169cdb",
+    "source_sha": "c2d56f6b0972d221ff9e30aefc508ea8b9291123"
   },
   "Doc PDF/ja/maiagent-tech-gitbook_ja.pdf": {
-    "blob": "ed5941f1287d50f0bad82ebe048a678afdcba2f3",
-    "source_sha": "63e7c1a39f168a804442a1dd5b8b86836bcf429a"
+    "blob": "4d3d2252d52e6964a1689484171d697d94d88565",
+    "source_sha": "c2d56f6b0972d221ff9e30aefc508ea8b9291123"
   },
   "Doc PDF/zh-tw/maiagent-tech-gitbook_zh-tw.pdf": {
-    "blob": "0a5f722ac74455aa92be78dff65682d0d0df3bc7",
-    "source_sha": "63e7c1a39f168a804442a1dd5b8b86836bcf429a"
+    "blob": "f03834ba4d9a35d6b56973e188fb1a78813da450",
+    "source_sha": "c2d56f6b0972d221ff9e30aefc508ea8b9291123"
   }
 }
