@@ -1,11 +1,11 @@
 {
   "Doc PDF/en/maiagent-user-guide-gitbook_en.pdf": {
-    "blob": "8aab72d226fa325bfd4b7a2eadbd955331f90a68",
-    "source_sha": "062247555854ff29aa02c8750d77742b3f4fa727"
+    "blob": "2d2f9893d0f879a6351901c08aeafe71c07c617d",
+    "source_sha": "501fe52db1c31d4b86c7fce3c0f397ae38592b8c"
   },
   "Doc PDF/ja/maiagent-user-guide-gitbook_ja.pdf": {
-    "blob": "094d227afa587d80666403ca4fa68178cc0f6260",
-    "source_sha": "062247555854ff29aa02c8750d77742b3f4fa727"
+    "blob": "59a1f040536d241445ef1a8e18c67af98dadcbfb",
+    "source_sha": "501fe52db1c31d4b86c7fce3c0f397ae38592b8c"
   },
   "Doc PDF/th/maiagent-user-guide-gitbook_th.pdf": {
     "blob": "8a3e41f0e41f9b2d43861d234039f97aee96dd45",
@@ -16,7 +16,7 @@
     "source_sha": "501fe52db1c31d4b86c7fce3c0f397ae38592b8c"
   },
   "Doc PDF/zh-tw/maiagent-user-guide-gitbook_zh-tw.pdf": {
-    "blob": "9abd48e2467c4e92a12c4b20a619076ee35691b0",
-    "source_sha": "96ac840d138e5128353a4d4f6e2b03f0a0fabb0f"
+    "blob": "e46cf7c4783b870a1989cb42d991a543195e6e4c",
+    "source_sha": "501fe52db1c31d4b86c7fce3c0f397ae38592b8c"
   }
 }
